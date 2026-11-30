@@ -1,0 +1,2 @@
+// Run in authenticated local browser console; read-only sequential test.
+(async()=>{const times=[];let failed=0;for(let i=0;i<100;i++){const start=performance.now();const r=await fetch('/children/child-fatima/scores',{credentials:'same-origin',cache:'no-store'});await r.text();if(r.ok)times.push(performance.now()-start);else failed++;}times.sort((a,b)=>a-b);console.table({successful:times.length,failed,mean:times.reduce((a,b)=>a+b,0)/times.length,p95:times[Math.ceil(times.length*.95)-1],min:times[0],max:times.at(-1)});})();

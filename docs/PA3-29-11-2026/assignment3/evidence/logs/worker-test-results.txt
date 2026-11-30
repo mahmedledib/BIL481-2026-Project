@@ -1,0 +1,735 @@
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/accounts.test.ts[2m > [22maccounts[2m > [22madmin creates any role; initial password is 4 digits, returned once, and forces a change[33m 476[2mms[22m[39m
+ [32mÔ£ô[39m test/accounts.test.ts[2m > [22maccounts[2m > [22mmanager may create teacher and parent only[33m 530[2mms[22m[39m
+ [32mÔ£ô[39m test/accounts.test.ts[2m > [22maccounts[2m > [22mteacher and parent cannot create accounts[33m 684[2mms[22m[39m
+ [32mÔ£ô[39m test/accounts.test.ts[2m > [22maccounts[2m > [22mvalidates input: parent username must be an 8-digit phone; duplicates conflict
+ [32mÔ£ô[39m test/accounts.test.ts[2m > [22maccounts[2m > [22mcreates children with the parent; parent lists them via /me/children only[33m 406[2mms[22m[39m
+ [32mÔ£ô[39m test/accounts.test.ts[2m > [22maccounts[2m > [22mGET /accounts?role= filters; manager sees only teachers and parents[33m 1014[2mms[22m[39m
+ [32mÔ£ô[39m test/accounts.test.ts[2m > [22maccounts[2m > [22mPATCH changes the name only; manager cannot touch a manager or admin[33m 771[2mms[22m[39m
+ [32mÔ£ô[39m test/accounts.test.ts[2m > [22maccounts[2m > [22mDELETE account: 204, tokens die; deleting a parent deletes children and their scores[33m 471[2mms[22m[39m
+ [32mÔ£ô[39m test/accounts.test.ts[2m > [22maccounts[2m > [22mDELETE account: 403 for teacher, for manager on a manager, and for self; 404 unknown; 409 for a teaching teacher[33m 783[2mms[22m[39m
+ [32mÔ£ô[39m test/accounts.test.ts[2m > [22maccounts[2m > [22mreset-password: admin/manager only; returns a fresh 4-digit password[33m 878[2mms[22m[39m
+ [32mÔ£ô[39m test/accounts.test.ts[2m > [22maccounts[2m > [22mchildren: add, patch, delete; admin/manager only; 404s[33m 1167[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m11 passed[39m[22m[90m (11)[39m
+[2m   Start at [22m 16:17:56
+[2m   Duration [22m 9.33s[2m (transform 339ms, setup 615ms, collect 30ms, tests 7.46s, environment 0ms, prepare 273ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-40fad6b3bc7a20de6d6c
+947baf885162\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-40fad6b3bc7a20de6d6c947baf8851
+62\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/auth.test.ts[2m > [22mauth[2m > [22mlogin returns token, role and mustChangePassword
+ [32mÔ£ô[39m test/auth.test.ts[2m > [22mauth[2m > [22mstores only a hash of the token, valid for six months
+ [32mÔ£ô[39m test/auth.test.ts[2m > [22mauth[2m > [22mPBKDF2 uses at most 100,000 iterations (Workers limit) with a per-user salt
+ [32mÔ£ô[39m test/auth.test.ts[2m > [22mauth[2m > [22mrejects wrong credentials with 401 and unauthenticated calls with 401
+ [32mÔ£ô[39m test/auth.test.ts[2m > [22mauth[2m > [22mrejects an expired token
+ [32mÔ£ô[39m test/auth.test.ts[2m > [22mauth[2m > [22mlogout invalidates the token
+ [32mÔ£ô[39m test/auth.test.ts[2m > [22mauth[2m > [22mpassword change clears mustChangePassword and invalidates all tokens[33m 369[2mms[22m[39m
+ [32mÔ£ô[39m test/auth.test.ts[2m > [22mauth[2m > [22mpassword change checks the old password and minimum length
+ [32mÔ£ô[39m test/auth.test.ts[2m > [22mauth[2m > [22mwhile mustChangePassword, every endpoint but /auth/password and /auth/logout returns 403[33m 351[2mms[22m[39m
+ [32mÔ£ô[39m test/auth.test.ts[2m > [22mauth[2m > [22mapplies the must-change gate to a forced token again after reset-password[33m 707[2mms[22m[39m
+ [32mÔ£ô[39m test/auth.test.ts[2m > [22mauth[2m > [22mrate-limits: five failures are 401, the sixth is 429, even with the right password[33m 500[2mms[22m[39m
+ [32mÔ£ô[39m test/auth.test.ts[2m > [22mauth[2m > [22mlockout is per username and expires after 15 minutes; success resets the count[33m 1480[2mms[22m[39m
+ [32mÔ£ô[39m test/auth.test.ts[2m > [22mauth[2m > [22mrole is read from D1 on every request, not from the token[33m 474[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m13 passed[39m[22m[90m (13)[39m
+[2m   Start at [22m 16:18:08
+[2m   Duration [22m 6.74s[2m (transform 339ms, setup 610ms, collect 29ms, tests 4.91s, environment 0ms, prepare 258ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-6dba42f6e598f96a9538
+138f1b8a0dca\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-6dba42f6e598f96a9538138f1b8a0d
+ca\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mauthoring is Admin only[2m > [22mevery authoring endpoint returns 403 for manager, teacher and parent[33m 1336[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mcourses, lessons, stop order[2m > [22mcreates courses and lessons and sets an interleaved order; replaces on second PUT[33m 1164[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mcourses, lessons, stop order[2m > [22mvalidates stops: types, labels, references; failure leaves the old order intact[33m 1234[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mcourses, lessons, stop order[2m > [22mlesson for an unknown course is 404; missing id or title is 400[33m 1474[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mtribes, themes, puzzles, informative stops ÔåÆ GitHub tree[2m > [22mcommits the Detailed Design 3.2 tree[33m 1607[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mtribes, themes, puzzles, informative stops ÔåÆ GitHub tree[2m > [22mtribe id (POST /tribes)[2m > [22maccepts a valid id and uses it as the folder name[33m 1441[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mtribes, themes, puzzles, informative stops ÔåÆ GitHub tree[2m > [22mtribe id (POST /tribes)[2m > [22mrejects a bad id with 400[33m 1654[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mtribes, themes, puzzles, informative stops ÔåÆ GitHub tree[2m > [22mtribe id (POST /tribes)[2m > [22mrejects a missing id with 400[33m 1471[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mtribes, themes, puzzles, informative stops ÔåÆ GitHub tree[2m > [22mtribe id (POST /tribes)[2m > [22mreturns 409 with the Arabic message for a duplicate id[33m 1589[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mtribes, themes, puzzles, informative stops ÔåÆ GitHub tree[2m > [22ma tribe upload is one atomic commit and requires all four files[33m 1793[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mtribes, themes, puzzles, informative stops ÔåÆ GitHub tree[2m > [22mpuzzle needs an existing tribe and object parameters; a theme field is dropped[33m 2089[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mtribes, themes, puzzles, informative stops ÔåÆ GitHub tree[2m > [22minformative stop: html, note, and images by id with {{id}} replaced in src[33m 1788[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mtribes, themes, puzzles, informative stops ÔåÆ GitHub tree[2m > [22mwarns about an id used with no image and an image no HTML uses; still saves[33m 1822[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mtribes, themes, puzzles, informative stops ÔåÆ GitHub tree[2m > [22mimage pairs must line up and have safe unique ids; blank note writes no file[33m 2108[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mtribes, themes, puzzles, informative stops ÔåÆ GitHub tree[2m > [22mrejects unsafe upload file names[33m 1934[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mtribes, themes, puzzles, informative stops ÔåÆ GitHub tree[2m > [22mmultipart endpoints reject non-multipart bodies[33m 1949[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mshared libraries: custom blocks and predefined functions[2m > [22mblocks: create, replace, delete; id conflicts and 404s[33m 2476[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mshared libraries: custom blocks and predefined functions[2m > [22mfunctions: the id is the name in the def line, not the file name[33m 2102[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mshared libraries: custom blocks and predefined functions[2m > [22mfunctions: rejects 0 or 2+ top-level defs, ignores nested defs and defs in docstrings, and duplicates[33m 2456[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mshared libraries: custom blocks and predefined functions[2m > [22mfunctions: replace needs the same def name; delete[33m 2535[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mlistings for the dashboard[2m > [22mlists blocks and functions (with the docstring summary) and is Admin only[33m 2998[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mlistings for the dashboard[2m > [22ma missing GITHUB_TOKEN fails loudly unless local content is allowed[33m 2430[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mtribe description (Admin only)[2m > [22mcreates with a description (trimmed), stores NULL without one, and an update changes or clears it[33m 3071[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mtribe description (Admin only)[2m > [22mrejects more than 300 characters with 400 on create and update, and accepts exactly 300[33m 3082[2mms[22m[39m
+ [32mÔ£ô[39m test/authoring.test.ts[2m > [22mtribe description (Admin only)[2m > [22mappears for the admin and for nobody else, on any endpoint[33m 11825[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m25 passed[39m[22m[90m (25)[39m
+[2m   Start at [22m 16:18:17
+[2m   Duration [22m 61.47s[2m (transform 360ms, setup 633ms, collect 55ms, tests 59.52s, environment 1ms, prepare 285ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-e47a155ed70971e6e4a1
+2d9074e0a974\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-e47a155ed70971e6e4a12d9074e0a9
+74\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22mclasses[2m > [22mPOST /classes: admin/manager only; validates teacher and course; a teacher may have several classes[33m 1670[2mms[22m[39m
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22mclasses[2m > [22mGET /me/class: teacher only[33m 1688[2mms[22m[39m
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22mclasses[2m > [22mroster and student management: admin, manager, the class teacher; nobody else[33m 1856[2mms[22m[39m
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22mclasses[2m > [22ma child can be in only one class[33m 1835[2mms[22m[39m
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22mclasses[2m > [22ma reassigned teacher loses access to the old class on the very next request[33m 2151[2mms[22m[39m
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22mclasses[2m > [22mPATCH /classes: admin/manager only; validates; can give a teacher a second class[33m 2256[2mms[22m[39m
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22mclasses[2m > [22ma teacher with several classes has every permission in each, lists them, and keeps the first when given another[33m 3700[2mms[22m[39m
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22mclasses[2m > [22mdeleting a child unlinks it from its class (FR-6)[33m 3482[2mms[22m[39m
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22mcatalogue[2m > [22mGET /courses/{id}/catalogue returns lessons ÔåÆ levels ÔåÆ stops in order, with urls[33m 4145[2mms[22m[39m
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22mcatalogue[2m > [22mGET /courses/{id}/catalogue: 403 for other teachers and parents, 404 unknown[33m 4764[2mms[22m[39m
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22mcatalogue[2m > [22mGET /children/{id}/catalogue: the linked parent gets the child's class course; others get 403[33m 5216[2mms[22m[39m
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22mcatalogue[2m > [22ma lesson added later shows up in bound classes immediately[33m 5551[2mms[22m[39m
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22menrollment history[2m > [22ma child with no enrollment has no courses[33m 5661[2mms[22m[39m
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22menrollment history[2m > [22madding a child enrolls them in the class course (current); removing keeps it as past[33m 5355[2mms[22m[39m
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22menrollment history[2m > [22mbinding a course enrolls the roster; unbinding it closes the enrollment; the teacher can be changed on its own[33m 6251[2mms[22m[39m
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22menrollment history[2m > [22mre-enrolling in the same course lists it once, as current[33m 7890[2mms[22m[39m
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22menrollment history[2m > [22monly the linked parent, the child's teacher, manager and admin may read it[33m 9281[2mms[22m[39m
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22menrollment history[2m > [22mcatalogue?courseId= only for courses in the child's history[33m 9326[2mms[22m[39m
+ [32mÔ£ô[39m test/classes.test.ts[2m > [22menrollment history[2m > [22mdeleting a child removes their history[33m 9770[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m19 passed[39m[22m[90m (19)[39m
+[2m   Start at [22m 16:19:21
+[2m   Duration [22m 93.94s[2m (transform 355ms, setup 628ms, collect 48ms, tests 91.89s, environment 0ms, prepare 295ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-209b990f7f9e32dd02e4
+f06b4ae2ba0f\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-209b990f7f9e32dd02e4f06b4ae2ba
+0f\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/content.test.ts[2m > [22mGET /content/*[2m > [22mis public and serves files from the content repo with the right content types
+ [32mÔ£ô[39m test/content.test.ts[2m > [22mGET /content/*[2m > [22m404 for missing files; 405 for writes; rejects traversal
+ [32mÔ£ô[39m test/content.test.ts[2m > [22mGET /content/*[2m > [22mserves repeat reads from the edge cache
+ [32mÔ£ô[39m test/content.test.ts[2m > [22mGET /content/*[2m > [22ma publish is live immediately, with no redeploy: uploaded files are served and replaced ones are not stale
+ [32mÔ£ô[39m test/content.test.ts[2m > [22mGET /content/*[2m > [22mreports a content-repository failure as 502
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m5 passed[39m[22m[90m (5)[39m
+[2m   Start at [22m 16:20:58
+[2m   Duration [22m 2.41s[2m (transform 345ms, setup 614ms, collect 41ms, tests 520ms, environment 0ms, prepare 288ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-a484ed8f09093e30ccda
+b7a36df4273d\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-a484ed8f09093e30ccdab7a36df427
+3d\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/cookie.test.ts[2m > [22msession cookie (dashboard)[2m > [22mcookie helpers: HttpOnly, Secure, SameSite=Lax, six-month Max-Age; clear expires it
+ [32mÔ£ô[39m test/cookie.test.ts[2m > [22msession cookie (dashboard)[2m > [22ma cookie authenticates the same session as the Bearer token (safe methods need no Origin)
+ [32mÔ£ô[39m test/cookie.test.ts[2m > [22msession cookie (dashboard)[2m > [22mcookie + state-changing method: Origin must match the Worker origin
+ [32mÔ£ô[39m test/cookie.test.ts[2m > [22msession cookie (dashboard)[2m > [22mBearer requests are not subject to the Origin check
+ [32mÔ£ô[39m test/cookie.test.ts[2m > [22msession cookie (dashboard)[2m > [22mlogout and password change clear the cookie; the must-change gate applies to cookies too[33m 415[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m5 passed[39m[22m[90m (5)[39m
+[2m   Start at [22m 16:21:03
+[2m   Duration [22m 2.91s[2m (transform 345ms, setup 624ms, collect 32ms, tests 1.01s, environment 1ms, prepare 284ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-255173d7272e94e4c708
+5c1021248ed4\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-255173d7272e94e4c7085c1021248e
+d4\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/course-lock.test.ts[2m > [22mbinding, order and state: who may do what[2m > [22mnew bindings start locked, in the given order; the list is readable by the class teacher, manager, admin[33m 1998[2mms[22m[39m
+ [32mÔ£ô[39m test/course-lock.test.ts[2m > [22mbinding, order and state: who may do what[2m > [22mbind / unbind / reorder: admin and manager only; the teacher cannot, even for their own class[33m 2640[2mms[22m[39m
+ [32mÔ£ô[39m test/course-lock.test.ts[2m > [22mbinding, order and state: who may do what[2m > [22mactivation: the teacher of that class, manager and admin; never another class's teacher or a parent[33m 2897[2mms[22m[39m
+ [32mÔ£ô[39m test/course-lock.test.ts[2m > [22mbinding, order and state: who may do what[2m > [22mGET /me/classes carries each class's courses; a teacher previews a locked course[33m 3081[2mms[22m[39m
+ [32mÔ£ô[39m test/course-lock.test.ts[2m > [22mthe lock is enforced on every path for a parent session[2m > [22mlocked: courses list, catalogue, attempts (passed and failed), content files, play and lesson pages[33m 4628[2mms[22m[39m
+ [32mÔ£ô[39m test/course-lock.test.ts[2m > [22mthe lock is enforced on every path for a parent session[2m > [22munlock then access works; relock then access fails but scores remain[33m 5207[2mms[22m[39m
+ [32mÔ£ô[39m test/course-lock.test.ts[2m > [22mthe lock is enforced on every path for a parent session[2m > [22ma puzzle that is also in an active course stays open; one in no course of the child is unchanged[33m 4585[2mms[22m[39m
+ [32mÔ£ô[39m test/course-lock.test.ts[2m > [22mthe lock is enforced on every path for a parent session[2m > [22ma parent with two children: content is closed only when it is locked for some child and open for none[33m 5741[2mms[22m[39m
+ [32mÔ£ô[39m test/course-lock.test.ts[2m > [22mthe lock is enforced on every path for a parent session[2m > [22mpast courses: removing a child or unbinding keeps the course open as "previously enrolled"[33m 7235[2mms[22m[39m
+ [32mÔ£ô[39m test/course-lock.test.ts[2m > [22mthe lock is enforced on every path for a parent session[2m > [22ma course renamed by the admin keeps its binding, order and state[33m 7175[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m10 passed[39m[22m[90m (10)[39m
+[2m   Start at [22m 16:21:08
+[2m   Duration [22m 47.14s[2m (transform 368ms, setup 647ms, collect 63ms, tests 45.22s, environment 0ms, prepare 271ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-b7d5a6cd9a2fce1d43d5
+63fcffd97fde\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-b7d5a6cd9a2fce1d43d563fcffd97f
+de\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/dashboard-courses.test.ts[2m > [22mclasses list ("Ïğ┘ä┘üÏÁ┘ê┘ä")[2m > [22mshows the number of bound courses and how many are open, and the real teacher name[33m 1716[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard-courses.test.ts[2m > [22mclass page for Manager and Admin (dash-class)[2m > [22mlists the courses in order with their state; add, move and remove; the teacher form has no course field[33m 2411[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard-courses.test.ts[2m > [22mclass page for Manager and Admin (dash-class)[2m > [22mthe grades and lessons tabs follow ?course=[33m 2282[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard-courses.test.ts[2m > [22mteacher page[2m > [22mshows per-course state and the toggle; no add, remove or reorder; toggling opens the course for the parent[33m 2779[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard-courses.test.ts[2m > [22mteacher page[2m > [22ma teacher cannot add, remove or move courses, and cannot toggle another teacher's class[33m 3014[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard-courses.test.ts[2m > [22mparent courses page[2m > [22mlists every bound course in order; locked = lock, "┘àÏ║┘ä┘éÏ®", no link; active = link and progress; past ones follow[33m 3445[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard-courses.test.ts[2m > [22mparent courses page[2m > [22mthe picker and the parent dashboard count only what is open[33m 3802[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m7 passed[39m[22m[90m (7)[39m
+[2m   Start at [22m 16:21:58
+[2m   Duration [22m 21.42s[2m (transform 362ms, setup 628ms, collect 55ms, tests 19.50s, environment 1ms, prepare 283ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-ef4e779290cf01e0bbba
+681b61e8535e\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-ef4e779290cf01e0bbba681b61e853
+5e\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mdashboard auth[2m > [22mredirects anonymous users to login, sets an HttpOnly cookie, sends each role home
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mdashboard auth[2m > [22mshows the mock copy for a wrong password and rejects a cross-origin POST
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mdashboard auth[2m > [22mlogin page has no demo box, no dark mode, no third-party requests
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mdashboard auth[2m > [22mforces a password change, validates it, then logs out with the success message[33m 503[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mdashboard auth[2m > [22mlogs out and clears the session
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mnavigation per role[2m > [22mshows each role exactly the mock sidebar and keeps other roles out[33m 1745[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mparent pages[2m > [22mpicker, courses (current only), lessons with lit pills, dash with best scores[33m 1868[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mparent pages[2m > [22ma course the child left stays listed as past, with its lessons[33m 1459[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mparent pages[2m > [22mopens a stop in the SPA with lesson context, chaining prev/next, and hands the token over[33m 1517[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mparent pages[2m > [22mnext after a level's last stop is the next level, then the next lesson[33m 1707[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mteacher and class pages[2m > [22mteacher sees students, grid and lessons; removes a student; opens run-only view[33m 2088[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mteacher and class pages[2m > [22mmanager edits the class (teacher only), adds a child, reads the course tree; admin gets the edit link[33m 3543[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mteacher with several classes[2m > [22mlists all classes, opens one by ?class=, refuses a class that is not theirs[33m 3078[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mteacher with several classes[2m > [22mclass form offers teachers who already have a class[33m 2472[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mmanager pages[2m > [22mcreates a parent with children (one-time password modal), edits, resets, deletes[33m 1817[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mmanager pages[2m > [22mcreates teachers and classes, and overview lists children without a class[33m 2424[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mmanager pages[2m > [22mescapes user-supplied names[33m 729[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22madmin pages and content[2m > [22moverview counts, managers page, courses[33m 1314[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22madmin pages and content[2m > [22mcourses area: course -> lesson -> level -> stop, ids, edit, reorder, delete, inline 409[33m 5567[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22madmin pages and content[2m > [22mauthors content through the tabs: tribe, theme, puzzle, stop with image ids, block, function[33m 5867[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22madmin pages and content[2m > [22mblock upload form: file input, derived id, inner id must match, existing id is not overwritten[33m 1353[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22madmin pages and content[2m > [22mrejects malformed input with an Arabic banner instead of a crash[33m 750[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpuzzle JSON upload and free editing[2m > [22mcreate form: optional file, editable id, label, extras carrier, script[33m 1084[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpuzzle JSON upload and free editing[2m > [22mcreate form: the preview panel is built with a tribe selected and the draft never needs a saved puzzle or theme[33m 1117[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpuzzle JSON upload and free editing[2m > [22mcreate form: the preselected tribe renders its parameter fields at open, no placeholder[33m 1107[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpuzzle JSON upload and free editing[2m > [22mcreate form: a tribe.html that failed to load is marked for the client retry, with no message text in the fragment[33m 1155[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpuzzle JSON upload and free editing[2m > [22mkeys the form has no field for are kept; an inner id is never stored[33m 1572[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpuzzle JSON upload and free editing[2m > [22m409 on create says the id exists and overwrites nothing[33m 1304[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpuzzle JSON upload and free editing[2m > [22medit: fixed id, extras kept and prefilled, label saved, scores note[33m 1647[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpuzzle JSON upload and free editing[2m > [22mgame description (tribe.json): create form, required, edit pre-fill, empty rejected, other keys kept, separate from the admin note[33m 3407[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpuzzle JSON upload and free editing[2m > [22mold tribe: description.txt shows pre-filled and is converted on save; with neither file the save is refused until a text is given[33m 1798[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpuzzle JSON upload and free editing[2m > [22mtheme form: "┘êÏÁ┘ü Ïğ┘ä┘éÏÁÏ®" saved as description.ar in theme.json, other keys and languages kept, empty removes the Arabic text[33m 1972[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpuzzle JSON upload and free editing[2m > [22mpuzzle form: inherited text (theme, else tribe) is shown; the description is saved only when edited; restore clears it[33m 2596[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpuzzle JSON upload and free editing[2m > [22mimmutable fields: clear Arabic message naming the field[33m 1636[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpuzzle JSON upload and free editing[2m > [22mtribe edit: files replaced in one go, warning with the counts, id read-only[33m 2060[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpuzzle JSON upload and free editing[2m > [22mtribe edit: text fields send only what changed (CRLF-insensitive)[33m 1855[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpuzzle JSON upload and free editing[2m > [22mtribe and theme delete go to the trash; the trash tab lists, restores and deletes now[33m 4095[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpuzzle JSON upload and free editing[2m > [22mpuzzle table: PATCH on change saves the theme (same tribe) or label without touching the parameters[33m 2424[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpuzzle JSON upload and free editing[2m > [22mtheme edit shows the tribe read-only[33m 1693[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mtribe id on the types form[2m > [22mrenders the required id field above the files, with hint, rule and validating script[33m 981[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mtribe id on the types form[2m > [22muses the same id rule as the API
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mtribe id on the types form[2m > [22m409 and 400 come back as the API Arabic message; success redirects[33m 1683[2mms[22m[39m
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpage script and fragments[2m > [22mtraps Tab inside open dashboard dialogs and closes them on Escape
+ [32mÔ£ô[39m test/dashboard.test.ts[2m > [22mpage script and fragments[2m > [22mbalances an uploaded tribe.html fragment
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m44 passed[39m[22m[90m (44)[39m
+[2m   Start at [22m 16:22:22
+[2m   Duration [22m 77.84s[2m (transform 385ms, setup 622ms, collect 99ms, tests 75.85s, environment 0ms, prepare 308ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-55c22ebeff64780d2220
+df733b75dafb\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-55c22ebeff64780d2220df733b75da
+fb\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/free-edit.test.ts[2m > [22mtribe edit[2m > [22mreplaces the given files and description in ONE commit, keeps the others, lists existing themes and puzzles
+ [32mÔ£ô[39m test/free-edit.test.ts[2m > [22mtribe edit[2m > [22mdescription-only JSON still works and makes no commit
+ [32mÔ£ô[39m test/free-edit.test.ts[2m > [22mtribe edit[2m > [22mis Admin only, 404 for an unknown tribe, 400 for an empty file[33m 496[2mms[22m[39m
+ [32mÔ£ô[39m test/free-edit.test.ts[2m > [22mtribe edit[2m > [22mrejects a different id (400), form or JSON
+ [32mÔ£ô[39m test/free-edit.test.ts[2m > [22mtheme edit[2m > [22mchanges values and images (replace or keep) in one commit
+ [32mÔ£ô[39m test/free-edit.test.ts[2m > [22mtheme edit[2m > [22mrejects a different id or tribe (400) and changes nothing
+ [32mÔ£ô[39m test/free-edit.test.ts[2m > [22mpuzzle edit[2m > [22mchanges parameters, label and theme of the same tribe; scores stay[33m 706[2mms[22m[39m
+ [32mÔ£ô[39m test/free-edit.test.ts[2m > [22mpuzzle edit[2m > [22mtheme of another tribe, or unknown, is 400
+ [32mÔ£ô[39m test/free-edit.test.ts[2m > [22mpuzzle edit[2m > [22mreplaces, keeps and removes the background
+ [32mÔ£ô[39m test/free-edit.test.ts[2m > [22mpuzzle edit[2m > [22mrejects a different id or tribe (400), JSON and multipart, and changes nothing[33m 322[2mms[22m[39m
+ [32mÔ£ô[39m test/free-edit.test.ts[2m > [22msubrequests of edits (500-file repo mock)[2m > [22meach edit stays within the budget with one commit[33m 321[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m11 passed[39m[22m[90m (11)[39m
+[2m   Start at [22m 16:23:42
+[2m   Duration [22m 5.52s[2m (transform 349ms, setup 612ms, collect 50ms, tests 3.64s, environment 0ms, prepare 272ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-e3f4973278e01c74763b
+c21d4b33ddcd\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-e3f4973278e01c74763bc21d4b33dd
+cd\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/hierarchy.test.ts[2m > [22mmigration 0005 sample course[2m > [22mleaves exactly the sample course with lesson_1, and no Y1C1..Y3C4 catalogue
+ [32mÔ£ô[39m test/hierarchy.test.ts[2m > [22mcourse ids[2m > [22mare owner-chosen: 201 with the id, 400 when invalid, 409 when taken
+ [32mÔ£ô[39m test/hierarchy.test.ts[2m > [22mcourse ids[2m > [22mcan be edited: 409 on a duplicate, and classes, lessons and enrollments follow the new id[33m 873[2mms[22m[39m
+ [32mÔ£ô[39m test/hierarchy.test.ts[2m > [22mcourse ids[2m > [22mcan be deleted only without lessons and without a bound class; otherwise 409[33m 931[2mms[22m[39m
+ [32mÔ£ô[39m test/hierarchy.test.ts[2m > [22mlesson and level ids[2m > [22mlesson ids are unique within a course only; level ids within a lesson only
+ [32mÔ£ô[39m test/hierarchy.test.ts[2m > [22mlesson and level ids[2m > [22mcan be edited, with 409 on a duplicate and 404 when missing[33m 301[2mms[22m[39m
+ [32mÔ£ô[39m test/hierarchy.test.ts[2m > [22mlesson and level ids[2m > [22mdelete is 409 while there are children, then 204[33m 366[2mms[22m[39m
+ [32mÔ£ô[39m test/hierarchy.test.ts[2m > [22morder[2m > [22mlessons, levels and stops keep an explicit order that can be replaced[33m 425[2mms[22m[39m
+ [32mÔ£ô[39m test/hierarchy.test.ts[2m > [22morder[2m > [22mGET level returns its stops in the order PUT stops saved them[33m 311[2mms[22m[39m
+ [32mÔ£ô[39m test/hierarchy.test.ts[2m > [22mwho may read the structure[2m > [22mstaff read it; teachers and parents do not[33m 1433[2mms[22m[39m
+ [32mÔ£ô[39m test/hierarchy.test.ts[2m > [22mprogress tree[2m > [22mthe parent, teacher and course catalogues are all course ÔåÆ lesson ÔåÆ level ÔåÆ stop[33m 1294[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m11 passed[39m[22m[90m (11)[39m
+[2m   Start at [22m 16:23:50
+[2m   Duration [22m 8.50s[2m (transform 356ms, setup 623ms, collect 50ms, tests 6.59s, environment 1ms, prepare 284ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-007f9c6de5323f5f7a43
+21d1d5c46cc5\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-007f9c6de5323f5f7a4321d1d5c46c
+c5\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/local-and-assets.test.ts[2m > [22mlocal content store (no GITHUB_TOKEN)[2m > [22mauthoring commits into local_content and /content serves it, including replace and delete
+ [32mÔ£ô[39m test/local-and-assets.test.ts[2m > [22mlocal content store (no GITHUB_TOKEN)[2m > [22mbinary files round-trip
+ [32mÔ£ô[39m test/local-and-assets.test.ts[2m > [22mrouting: /content, API, then static assets[2m > [22mserves the SPA for non-API paths and leaves the assets response (headers) untouched
+ [32mÔ£ô[39m test/local-and-assets.test.ts[2m > [22mrouting: /content, API, then static assets[2m > [22mthe dashboard owns '/' and /dashboard/* (ahead of assets)
+ [32mÔ£ô[39m test/local-and-assets.test.ts[2m > [22mrouting: /content, API, then static assets[2m > [22mAPI and /content take precedence over assets
+ [32mÔ£ô[39m test/local-and-assets.test.ts[2m > [22mrouting: /content, API, then static assets[2m > [22mcontent responses are same-origin and, for HTML, opt in to COEP
+ [32mÔ£ô[39m test/local-and-assets.test.ts[2m > [22mrouting: /content, API, then static assets[2m > [22mwithout an ASSETS binding, unknown paths are a JSON 404
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m7 passed[39m[22m[90m (7)[39m
+[2m   Start at [22m 16:24:02
+[2m   Duration [22m 2.17s[2m (transform 338ms, setup 614ms, collect 33ms, tests 306ms, environment 1ms, prepare 270ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-33356b2420aa27514127
+488464180e8c\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-33356b2420aa27514127488464180e
+8c\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/migration-0010.test.ts[2m > [22mmigration 0010 (class_courses)[2m > [22mexisting classes become class 1 course, active; rosters, enrollments and scores survive; the old column is gone
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m   Start at [22m 16:24:06
+[2m   Duration [22m 1.99s[2m (transform 333ms, setup 620ms, collect 19ms, tests 109ms, environment 0ms, prepare 286ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-6c7570b535c84d4cf974
+ae9c5ed799bf\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-6c7570b535c84d4cf974ae9c5ed799
+bf\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/puzzle-background.test.ts[2m > [22mpuzzle background image[2m > [22mexisting puzzles have none: backgroundUrl is null everywhere
+ [32mÔ£ô[39m test/puzzle-background.test.ts[2m > [22mpuzzle background image[2m > [22mcreate with a background stores it and exposes backgroundUrl
+ [32mÔ£ô[39m test/puzzle-background.test.ts[2m > [22mpuzzle background image[2m > [22mJSON create (no background) still works; jpg and webp are accepted
+ [32mÔ£ô[39m test/puzzle-background.test.ts[2m > [22mpuzzle background image[2m > [22mupdate without touching the background keeps it
+ [32mÔ£ô[39m test/puzzle-background.test.ts[2m > [22mpuzzle background image[2m > [22mupdate replaces the background, dropping the old file when the type changes
+ [32mÔ£ô[39m test/puzzle-background.test.ts[2m > [22mpuzzle background image[2m > [22mremoveBackground removes it; removing when none is harmless; file + remove is 400
+ [32mÔ£ô[39m test/puzzle-background.test.ts[2m > [22mpuzzle background image[2m > [22mrejects an invalid type or content with 400 and changes nothing
+ [32mÔ£ô[39m test/puzzle-background.test.ts[2m > [22mpuzzle background image[2m > [22mrejects a file over 2 MB with 400 (create and update)[33m 423[2mms[22m[39m
+ [32mÔ£ô[39m test/puzzle-background.test.ts[2m > [22mpuzzle background image[2m > [22mdeleting a puzzle deletes its background and its parameters file
+ [32mÔ£ô[39m test/puzzle-background.test.ts[2m > [22mpuzzle background image[2m > [22ma puzzle used by a stop cannot be deleted (409)
+ [32mÔ£ô[39m test/puzzle-background.test.ts[2m > [22mpuzzle background image[2m > [22mbackgroundUrl reaches the student catalogue endpoint (null when absent)[33m 1180[2mms[22m[39m
+ [32mÔ£ô[39m test/puzzle-background.test.ts[2m > [22mpuzzle background image[2m > [22mstays within the subrequest budget: create and update commit once with few calls[33m 364[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m
+[2m   Start at [22m 16:24:11
+[2m   Duration [22m 6.10s[2m (transform 351ms, setup 619ms, collect 46ms, tests 4.13s, environment 0ms, prepare 282ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-df53789c399cff2e674b
+eca78b076e70\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-df53789c399cff2e674beca78b076e
+70\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/puzzle-duplicate.test.ts[2m > [22mduplicate puzzle[2m > [22mcopies parameters, theme, label and background in one commit; rewrites only the id
+ [32mÔ£ô[39m test/puzzle-duplicate.test.ts[2m > [22mduplicate puzzle[2m > [22ma parameters file without an id is copied byte for byte; no background stays none
+ [32mÔ£ô[39m test/puzzle-duplicate.test.ts[2m > [22mduplicate puzzle[2m > [22mvalidates newId like create; 409 when taken; 404 when the source is missing
+ [32mÔ£ô[39m test/puzzle-duplicate.test.ts[2m > [22mduplicate puzzle[2m > [22msame permissions as create: admin and manager only[33m 805[2mms[22m[39m
+ [32mÔ£ô[39m test/puzzle-duplicate.test.ts[2m > [22mduplicate puzzle[2m > [22mstays within the subrequest budget against a 500-file repo
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m5 passed[39m[22m[90m (5)[39m
+[2m   Start at [22m 16:24:20
+[2m   Duration [22m 3.69s[2m (transform 351ms, setup 623ms, collect 46ms, tests 1.78s, environment 0ms, prepare 284ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-2e78450afa6e84137f72
+215ad4b0eba8\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-2e78450afa6e84137f72215ad4b0eb
+a8\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/scoring.test.ts[2m > [22mattempts[2m > [22ma passed attempt stores the score and returns bestScore[33m 1728[2mms[22m[39m
+ [32mÔ£ô[39m test/scoring.test.ts[2m > [22mattempts[2m > [22ma lower score never overwrites a higher one; a higher one does; equal is fine[33m 2182[2mms[22m[39m
+ [32mÔ£ô[39m test/scoring.test.ts[2m > [22mattempts[2m > [22ma failed attempt changes nothing, even if it carries a score[33m 2320[2mms[22m[39m
+ [32mÔ£ô[39m test/scoring.test.ts[2m > [22mattempts[2m > [22mrejects scores outside 0ÔÇô100, non-integers, missing score, and a bad passed flag[33m 2524[2mms[22m[39m
+ [32mÔ£ô[39m test/scoring.test.ts[2m > [22mattempts[2m > [22munknown puzzle is 404[33m 2568[2mms[22m[39m
+ [32mÔ£ô[39m test/scoring.test.ts[2m > [22mattempts[2m > [22ma parent cannot submit for, or read, another parent's child[33m 2722[2mms[22m[39m
+ [32mÔ£ô[39m test/scoring.test.ts[2m > [22mattempts[2m > [22mteachers, managers and admins cannot submit attempts (parent only) and cannot edit scores[33m 2955[2mms[22m[39m
+ [32mÔ£ô[39m test/scoring.test.ts[2m > [22mattempts[2m > [22munknown child: 403 for a parent (no probing), 404 for admin[33m 2999[2mms[22m[39m
+ [32mÔ£ô[39m test/scoring.test.ts[2m > [22mscores[2m > [22mGET /children/{id}/scores: linked parent, the child's teacher, manager, admin[33m 3572[2mms[22m[39m
+ [32mÔ£ô[39m test/scoring.test.ts[2m > [22mscores[2m > [22mGET /classes/{id}/scores: roster ├ù puzzle grid for the class teacher, manager, admin[33m 4092[2mms[22m[39m
+ [32mÔ£ô[39m test/scoring.test.ts[2m > [22mscores[2m > [22ma student with no scores still appears in the grid[33m 4083[2mms[22m[39m
+ [32mÔ£ô[39m test/scoring.test.ts[2m > [22mscores[2m > [22mscores survive class changes and are removed only with the child[33m 4456[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m
+[2m   Start at [22m 16:24:26
+[2m   Duration [22m 38.16s[2m (transform 354ms, setup 618ms, collect 46ms, tests 36.23s, environment 0ms, prepare 333ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-8bad84dc558fe00f2a8f
+f3fdef577ffe\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-8bad84dc558fe00f2a8ff3fdef577f
+fe\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/subrequests.test.ts[2m > [22mGitHub subrequests stay bounded with a 500-file repo[2m > [22mserves every dashboard content tab within the budget[33m 369[2mms[22m[39m
+ [32mÔ£ô[39m test/subrequests.test.ts[2m > [22mGitHub subrequests stay bounded with a 500-file repo[2m > [22mcreates, replaces and deletes with one commit each
+ [32mÔ£ô[39m test/subrequests.test.ts[2m > [22mGitHub subrequests stay bounded with a 500-file repo[2m > [22mcommits a multi-file upload in a bounded number of calls and rejects too many binary files
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m3 passed[39m[22m[90m (3)[39m
+[2m   Start at [22m 16:25:06
+[2m   Duration [22m 2.85s[2m (transform 347ms, setup 616ms, collect 41ms, tests 943ms, environment 0ms, prepare 284ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-c8da455189426647b377
+ac97887bd8d2\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-c8da455189426647b377ac97887bd8
+d2\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/themes.test.ts[2m > [22mtheme instances[2m > [22ma tribe has many themes with owner-chosen ids, each in its own folder
+ [32mÔ£ô[39m test/themes.test.ts[2m > [22mtheme instances[2m > [22mthe same id may exist in two tribes; a duplicate within a tribe is 409 (Arabic)
+ [32mÔ£ô[39m test/themes.test.ts[2m > [22mtheme instances[2m > [22minvalid or missing ids are 400 with an Arabic message
+ [32mÔ£ô[39m test/themes.test.ts[2m > [22mtheme instances[2m > [22mGET one returns values and images; PUT keeps images unless the same image id is uploaded
+ [32mÔ£ô[39m test/themes.test.ts[2m > [22mtheme instances[2m > [22mdelete moves the theme to the trash even while a puzzle uses it; the puzzle is kept
+ [32mÔ£ô[39m test/themes.test.ts[2m > [22mtheme instances[2m > [22mmanagers may author themes; teachers and parents may not[33m 854[2mms[22m[39m
+ [32mÔ£ô[39m test/themes.test.ts[2m > [22mpuzzles[2m > [22mrequires a valid id; duplicates within a tribe are 409, across tribes fine[33m 338[2mms[22m[39m
+ [32mÔ£ô[39m test/themes.test.ts[2m > [22mpuzzles[2m > [22ma theme of another tribe is rejected (400), and so is a missing or unknown theme
+ [32mÔ£ô[39m test/themes.test.ts[2m > [22mpuzzles[2m > [22mGET list, GET one (with the referenced theme instance), PUT edit[33m 312[2mms[22m[39m
+ [32mÔ£ô[39m test/themes.test.ts[2m > [22mpuzzles[2m > [22mediting a puzzle keeps students' scores and the lesson reference[33m 752[2mms[22m[39m
+ [32mÔ£ô[39m test/themes.test.ts[2m > [22minformative stop ids[2m > [22mrequired, valid, unique[33m 301[2mms[22m[39m
+ [32mÔ£ô[39m test/themes.test.ts[2m > [22mlesson item references[2m > [22m"<tribe>/<puzzle>" resolves; unknown references are 400 naming the reference; legacy ids stay valid[33m 453[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m12 passed[39m[22m[90m (12)[39m
+[2m   Start at [22m 16:25:12
+[2m   Duration [22m 6.19s[2m (transform 350ms, setup 614ms, collect 49ms, tests 4.28s, environment 0ms, prepare 278ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-7ec752f50050e71a04af
+3a736a46f3df\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-7ec752f50050e71a04af3a736a46f3
+df\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mGET /tribes/{tribe}/files[2m > [22mreturns the five files in ONE GitHub call, admin only[33m 1119[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mGET /tribes/{tribe}/files[2m > [22mfalls back to one read per file when GraphQL is refused[33m 969[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mGET /tribes/{tribe}/files[2m > [22ma missing file is null[33m 1051[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mGET /tribes/{tribe}/files[2m > [22mtribe edit keeps every file that is omitted[33m 1110[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22msoft delete of a tribe[2m > [22mis admin only[33m 1594[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22msoft delete of a tribe[2m > [22mmoves every content file to _trash/<tribe>__<timestamp>/ in ONE commit and keeps the scores[33m 1276[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22msoft delete of a tribe[2m > [22mdisappears from every list, catalogue and student endpoint[33m 1566[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22msoft delete of a tribe[2m > [22mkeeps its ids reserved: creating the tribe, or a puzzle or theme in it, is 409[33m 1498[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22msoft delete of a tribe[2m > [22ma stop on a trashed puzzle is hidden from students and marked for the admin[33m 1637[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mtrash endpoints[2m > [22mGET /trash lists the items with days remaining, admin only[33m 2305[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mtrash endpoints[2m > [22mrestore moves the files back in ONE commit and everything works again[33m 2099[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mtrash endpoints[2m > [22mrestore is 409 when a file already exists at the original path, and changes nothing[33m 2136[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mtrash endpoints[2m > [22mpermanent delete removes rows, scores, stops and trash files at once[33m 2609[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mpurge[2m > [22mremoves only what is older than 30 days: rows, scores and trash files, in ONE commit[33m 2800[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mpurge[2m > [22mthe daily scheduled trigger runs it[33m 2487[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mpurge[2m > [22mnothing to purge is a no-op without GitHub calls[33m 2592[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mtheme in the trash[2m > [22mgoes to the trash; its puzzles are kept with their theme_id and answer noTheme everywhere[33m 2722[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mtheme in the trash[2m > [22man untrashed theme gives noTheme false[33m 2436[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mtheme in the trash[2m > [22mthe dashboard sends a student to the SPA with noTheme=1[33m 2863[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mtheme in the trash[2m > [22ma new puzzle cannot use a trashed theme, a theme of another tribe, or an unknown one (400)[33m 2939[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mtheme in the trash[2m > [22mrestoring it fixes its puzzles automatically[33m 3367[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mtheme in the trash[2m > [22mrestore is 409 on a file conflict, and while its tribe is in the trash[33m 4039[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mtheme in the trash[2m > [22mafter the purge the puzzles have theme_id NULL and still answer noTheme[33m 4704[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mtheme in the trash[2m > [22mpermanent delete of the theme works the same way[33m 4772[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mtheme in the trash[2m > [22ma theme trashed on its own is purged on its own schedule, even inside a trashed tribe[33m 5070[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mtheme in the trash[2m > [22mtheme delete stays Admin or Manager; a teacher gets 403[33m 6217[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mPATCH /tribes/{tribe}/puzzles/{id}[2m > [22mchanges the label alone, the theme alone, or both, without touching parameters or making a commit[33m 6382[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mPATCH /tribes/{tribe}/puzzles/{id}[2m > [22man empty body is a no-op[33m 6049[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mPATCH /tribes/{tribe}/puzzles/{id}[2m > [22ma theme of another tribe, a trashed theme and an unknown theme are 400[33m 9705[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mPATCH /tribes/{tribe}/puzzles/{id}[2m > [22mparameters and identity fields are refused; scores and ref stay[33m 7651[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mPATCH /tribes/{tribe}/puzzles/{id}[2m > [22mis open to a manager, closed to a teacher; 404 for an unknown puzzle[33m 10580[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22mPATCH /tribes/{tribe}/puzzles/{id}[2m > [22mPUT with a trashed theme is 400 as well[33m 8212[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22ma 500-file repo stays within the subrequest budget[2m > [22mtrash, restore and purge are each one commit and a handful of calls[33m 8772[2mms[22m[39m
+ [32mÔ£ô[39m test/trash.test.ts[2m > [22ma 500-file repo stays within the subrequest budget[2m > [22ma purge run takes at most 10 items; the next run takes the rest[33m 8175[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m34 passed[39m[22m[90m (34)[39m
+[2m   Start at [22m 16:25:21
+[2m   Duration [22m 135.51s[2m (transform 357ms, setup 611ms, collect 66ms, tests 133.60s, environment 0ms, prepare 273ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-31356aad98926ea6c66b
+d6a3130dd8b5\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-31356aad98926ea6c66bd6a3130dd8
+b5\d1\miniflare-D1DatabaseObject'
+
+[1m[7m[36m RUN [39m[27m[22m [36mv3.0.9 [39m[90mC:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/worker[39m
+
+[vpw:info] Starting single runtime for vitest.config.ts...
+ [32mÔ£ô[39m test/tribe-description.test.ts[2m > [22mtribe.json description (layer 3: shown to students when no theme / puzzle text)[2m > [22mcreate is rejected without a description, with blank/invalid/oversized ones, and writes nothing
+ [32mÔ£ô[39m test/tribe-description.test.ts[2m > [22mtribe.json description (layer 3: shown to students when no theme / puzzle text)[2m > [22mcreate accepts a tribe.json file, a string description (normalised to {ar}) or the game_description text
+ [32mÔ£ô[39m test/tribe-description.test.ts[2m > [22mtribe.json description (layer 3: shown to students when no theme / puzzle text)[2m > [22mArabic UTF-8 and emoji round-trip through create, GET files and edit; exactly 1000 characters are allowed
+ [32mÔ£ô[39m test/tribe-description.test.ts[2m > [22mtribe.json description (layer 3: shown to students when no theme / puzzle text)[2m > [22mevery save needs a description: emptying it is rejected and the stored one is kept; other saves keep other keys
+ [32mÔ£ô[39m test/tribe-description.test.ts[2m > [22mtribe.json description (layer 3: shown to students when no theme / puzzle text)[2m > [22ma tribe with neither tribe.json nor description.txt cannot be saved until a description is given
+ [32mÔ£ô[39m test/tribe-description.test.ts[2m > [22mtribe.json description (layer 3: shown to students when no theme / puzzle text)[2m > [22mdescription.txt is converted to tribe.json on the first save (idempotent); a read changes nothing
+ [32mÔ£ô[39m test/tribe-description.test.ts[2m > [22mtheme and puzzle descriptions (layers 2 and 1)[2m > [22mtheme "description": string or {ar}, stored as {ar}, other keys kept, empty removed, 1000-character limit
+ [32mÔ£ô[39m test/tribe-description.test.ts[2m > [22mtheme and puzzle descriptions (layers 2 and 1)[2m > [22mpuzzle "description": string or {ar} up to 1000 characters, stored as {ar}; empty is omitted
+
+[2m Test Files [22m [1m[32m1 passed[39m[22m[90m (1)[39m
+[2m      Tests [22m [1m[32m8 passed[39m[22m[90m (8)[39m
+[2m   Start at [22m 16:27:39
+[2m   Duration [22m 3.43s[2m (transform 349ms, setup 617ms, collect 43ms, tests 1.57s, environment 1ms, prepare 261ms)[22m
+
+[vpw:debug] Shutting down runtimes...
+npx.cmd : vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resourc
+e busy or locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-7548c99017bb6e8fb3b0
+9fa1d9582b1d\cache\miniflare-CacheObject'
+At line:3 char:5
++     npx.cmd vitest run "test/$($file.Name)" --reporter=verbose 2>&1 |
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (vitest-pool-wor...re-CacheObject':String) [ 
+   ], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+vitest-pool-worker: Unable to remove temporary directory: Error: EBUSY: resource busy or 
+locked, rmdir 'C:\Users\[redacted]\AppData\Local\Temp\miniflare-7548c99017bb6e8fb3b09fa1d9582b
+1d\d1\miniflare-D1DatabaseObject'
