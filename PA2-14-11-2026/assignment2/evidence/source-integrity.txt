@@ -1,6 +1,0 @@
-Input: kids-code-academy-v0-main.zip
-ZIP comment / source identifier: a63518f38202832f1d47fc457203c3a8dc7107f1
-SHA-256: b0408ee5c9cb78aee6579a97aa571d1cc37c34aac14b340f06ddc191e8ecfbfb
-Archive file entries verified byte-for-byte against extracted source: 468
-Mismatches: 0
-No application source, migration or existing CI workflow is included for replacement in the submission.

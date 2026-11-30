@@ -1,6 +1,0 @@
-SQLite 3.46.1
-Disposable in-memory database. Submitted scores 80 then 50.
-Expected maximum: 80
-Actual maximum: 80
-PASS
-PostgreSQL and Express comparisons are illustrative and were not executed.
