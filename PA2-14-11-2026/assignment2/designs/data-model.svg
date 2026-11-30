@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="499" height="68" preserveAspectRatio="xMinYMin meet" viewBox="0 0 499 68" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="499" height="68"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-68)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0.0" y="13" width="115.0" height="42" rx="5" ry="5" style="stroke: rgb(14%,41%,53%); stroke-linecap: butt; stroke-width: 0.75; fill: rgb(91%,94%,96%); fill-rule: evenodd;"/>
+			<text x="45.7568359375" y="42.5" style="font-family: DV-Bold; font-size: 7.4px;fill: rgb(8%,20%,30%); stroke:none;" transform="translate(0,85) scale(1,-1)">Users</text>
+			<text x="27.638037109375" y="31.5" style="font-family: DV; font-size: 7.4px;fill: rgb(8%,20%,30%); stroke:none;" transform="translate(0,63) scale(1,-1)">Parent / teacher</text>
+			<path d="M 115,34 L 126,34 Z" style="stroke: rgb(14%,41%,53%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<polygon points="126 34, 121 37, 121 31" style="stroke: rgb(14%,41%,53%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,41%,53%); fill-rule: evenodd;"/>
+			<rect x="128.0" y="13" width="115.0" height="42" rx="5" ry="5" style="stroke: rgb(14%,41%,53%); stroke-linecap: butt; stroke-width: 0.75; fill: rgb(91%,94%,96%); fill-rule: evenodd;"/>
+			<text x="147.24619140625" y="42.5" style="font-family: DV-Bold; font-size: 7.4px;fill: rgb(8%,20%,30%); stroke:none;" transform="translate(0,85) scale(1,-1)">Children + classes</text>
+			<text x="147.898388671875" y="31.5" style="font-family: DV; font-size: 7.4px;fill: rgb(8%,20%,30%); stroke:none;" transform="translate(0,63) scale(1,-1)">Roster + enrollment</text>
+			<path d="M 243,34 L 254,34 Z" style="stroke: rgb(14%,41%,53%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<polygon points="254 34, 249 37, 249 31" style="stroke: rgb(14%,41%,53%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,41%,53%); fill-rule: evenodd;"/>
+			<rect x="256.0" y="13" width="115.0" height="42" rx="5" ry="5" style="stroke: rgb(14%,41%,53%); stroke-linecap: butt; stroke-width: 0.75; fill: rgb(91%,94%,96%); fill-rule: evenodd;"/>
+			<text x="296.869873046875" y="42.5" style="font-family: DV-Bold; font-size: 7.4px;fill: rgb(8%,20%,30%); stroke:none;" transform="translate(0,85) scale(1,-1)">Courses</text>
+			<text x="273.004150390625" y="31.5" style="font-family: DV; font-size: 7.4px;fill: rgb(8%,20%,30%); stroke:none;" transform="translate(0,63) scale(1,-1)">Lesson → level → stop</text>
+			<path d="M 371,34 L 382,34 Z" style="stroke: rgb(14%,41%,53%); stroke-linecap: butt; stroke-width: 1.1;"/>
+			<polygon points="382 34, 377 37, 377 31" style="stroke: rgb(14%,41%,53%); stroke-linecap: butt; stroke-width: 1; fill: rgb(14%,41%,53%); fill-rule: evenodd;"/>
+			<rect x="384.0" y="13" width="115.0" height="42" rx="5" ry="5" style="stroke: rgb(14%,41%,53%); stroke-linecap: butt; stroke-width: 0.75; fill: rgb(91%,94%,96%); fill-rule: evenodd;"/>
+			<text x="417.437353515625" y="42.5" style="font-family: DV-Bold; font-size: 7.4px;fill: rgb(8%,20%,30%); stroke:none;" transform="translate(0,85) scale(1,-1)">Best scores</text>
+			<text x="414.832177734375" y="31.5" style="font-family: DV; font-size: 7.4px;fill: rgb(8%,20%,30%); stroke:none;" transform="translate(0,63) scale(1,-1)">Child × puzzle</text>
+		</g>
+	</g>
+</svg>
