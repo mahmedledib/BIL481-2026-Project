@@ -1,0 +1,759 @@
+[wrangler:info] GET /dashboard/child/child-umaima/lessons 200 OK (28ms)
+[wrangler:info] GET /dashboard/child/child-umaima/levels 200 OK (27ms)
+[wrangler:info] GET /dashboard/play 200 OK (27ms)
+[wrangler:info] GET /index.html 200 OK (6ms)
+[wrangler:info] GET /dist/main.css 304 Not Modified (5ms)
+[wrangler:info] GET /dist/main.js 304 Not Modified (7ms)
+[wrangler:info] GET /dist/chunk-IIGMJ4WP.js 304 Not Modified (5ms)
+[wrangler:info] GET /dist/chunk-OOJM4CTU.js 304 Not Modified (6ms)
+[wrangler:info] GET /content/catcher/puzzle_parameters/catcher_1.json 200 OK (24ms)
+[wrangler:info] GET /dist/tajawal-arabic-700-normal-P3H7OBGL.woff2 304 Not Modified (21ms)
+[wrangler:info] GET /dist/tajawal-latin-700-normal-7KSL63JY.woff2 304 Not Modified (23ms)
+[wrangler:info] GET /content/catcher/tribe.js 200 OK (12ms)
+[wrangler:info] GET /content/catcher/theme.js 200 OK (22ms)
+[wrangler:info] GET /content/catcher/theme_parameters/theme.json 200 OK (35ms)
+[wrangler:info] GET /content/Puzzle.js 200 OK (10ms)
+[wrangler:info] GET /content/custom_blockly_blocks/when_key_pressed.json 200 OK (9ms)
+[wrangler:info] GET /content/custom_blockly_blocks/move_left.json 200 OK (19ms)
+[wrangler:info] GET /content/custom_blockly_blocks/move_right.json 200 OK (31ms)
+[wrangler:info] GET /content/catcher/tribe.json 404 Not Found (7ms)
+[wrangler:info] GET /content/catcher/theme_parameters/sky.svg 200 OK (18ms)
+[wrangler:info] GET /assets/flag.png 304 Not Modified (10ms)
+[wrangler:info] GET /assets/logo.png 304 Not Modified (9ms)
+[wrangler:info] GET /dist/cairo-arabic-700-normal-AUPFHDUF.woff2 304 Not Modified (12ms)
+[wrangler:info] GET /content/catcher/theme_parameters/orange.svg 200 OK (13ms)
+[wrangler:info] GET /dist/cairo-latin-800-normal-W3Q6IGBG.woff2 304 Not Modified (18ms)
+[wrangler:info] GET /dist/cairo-latin-700-normal-UTGYQEQO.woff2 304 Not Modified (18ms)
+[wrangler:info] GET /content/catcher/theme_parameters/basket.svg 200 OK (22ms)
+[wrangler:info] GET /dist/tajawal-latin-400-normal-FDC6VRGD.woff2 304 Not Modified (22ms)
+[wrangler:info] GET /dist/cairo-arabic-800-normal-B6SYGZKL.woff2 304 Not Modified (34ms)
+[wrangler:info] GET /dist/tajawal-arabic-400-normal-FXQDC2BB.woff2 304 Not Modified (23ms)
+[wrangler:info] GET /dist/media/handdelete.cur 200 OK (6ms)
+[wrangler:info] GET /dist/media/sprites.svg 200 OK (7ms)
+[wrangler:info] POST /children/child-umaima/attempts 200 OK (22ms)
+[wrangler:info] GET /dashboard/play 200 OK (29ms)
+[wrangler:info] GET /index.html 200 OK (8ms)
+[wrangler:info] GET /dist/main.css 304 Not Modified (5ms)
+[wrangler:info] GET /dist/main.js 304 Not Modified (8ms)
+[wrangler:info] GET /dist/chunk-IIGMJ4WP.js 304 Not Modified (5ms)
+[wrangler:info] GET /dist/chunk-OOJM4CTU.js 304 Not Modified (7ms)
+[wrangler:info] GET /content/catcher/puzzle_parameters/catcher_2.json 200 OK (23ms)
+[wrangler:info] GET /dist/tajawal-arabic-700-normal-P3H7OBGL.woff2 304 Not Modified (20ms)
+[wrangler:info] GET /dist/tajawal-latin-700-normal-7KSL63JY.woff2 304 Not Modified (24ms)
+[wrangler:info] GET /content/catcher/tribe.js 200 OK (10ms)
+[wrangler:info] GET /content/catcher/theme.js 200 OK (20ms)
+[wrangler:info] GET /content/catcher/theme_parameters/theme.json 200 OK (30ms)
+[wrangler:info] GET /content/Puzzle.js 200 OK (9ms)
+[wrangler:info] GET /content/custom_blockly_blocks/catcher_when_caught.json 200 OK (12ms)
+[wrangler:info] GET /content/custom_blockly_blocks/catcher_when_missed.json 200 OK (21ms)
+[wrangler:info] GET /content/custom_blockly_blocks/when_key_pressed.json 200 OK (30ms)
+[wrangler:info] GET /content/custom_blockly_blocks/move_left.json 200 OK (38ms)
+[wrangler:info] GET /content/custom_blockly_blocks/move_right.json 200 OK (48ms)
+[wrangler:info] GET /content/catcher/tribe.json 404 Not Found (6ms)
+[wrangler:info] GET /content/catcher/theme_parameters/sky.svg 200 OK (8ms)
+[wrangler:info] GET /assets/logo.png 304 Not Modified (9ms)
+[wrangler:info] GET /assets/flag.png 304 Not Modified (11ms)
+[wrangler:info] GET /content/catcher/theme_parameters/orange.svg 200 OK (13ms)
+[wrangler:info] GET /content/catcher/theme_parameters/basket.svg 200 OK (25ms)
+[wrangler:info] GET /dist/cairo-arabic-700-normal-AUPFHDUF.woff2 304 Not Modified (29ms)
+[wrangler:info] GET /dist/cairo-latin-800-normal-W3Q6IGBG.woff2 304 Not Modified (29ms)
+[wrangler:info] GET /dist/cairo-arabic-800-normal-B6SYGZKL.woff2 304 Not Modified (31ms)
+[wrangler:info] GET /dist/cairo-latin-700-normal-UTGYQEQO.woff2 304 Not Modified (34ms)
+[wrangler:info] GET /dist/tajawal-latin-400-normal-FDC6VRGD.woff2 304 Not Modified (14ms)
+[wrangler:info] GET /dist/tajawal-arabic-400-normal-FXQDC2BB.woff2 304 Not Modified (15ms)
+[wrangler:info] GET /dashboard/child/child-umaima/levels 200 OK (41ms)
+[wrangler:info] GET /dashboard/child/child-umaima/lessons 200 OK (31ms)
+[wrangler:info] GET /dashboard/child/child-umaima/courses 200 OK (30ms)
+[wrangler:info] GET /dashboard/child/child-umaima/lessons 200 OK (27ms)
+[wrangler:info] GET /dashboard/child/child-umaima/levels 200 OK (47ms)
+[wrangler:info] GET /dashboard/play 200 OK (20ms)
+[wrangler:info] GET /index.html 304 Not Modified (5ms)
+[wrangler:info] GET /dist/main.css 304 Not Modified (5ms)
+[wrangler:info] GET /dist/main.js 304 Not Modified (9ms)
+[wrangler:info] GET /dist/chunk-IIGMJ4WP.js 304 Not Modified (6ms)
+[wrangler:info] GET /dist/chunk-OOJM4CTU.js 304 Not Modified (6ms)
+[wrangler:info] GET /content/catcher/puzzle_parameters/catcher_2.json 200 OK (23ms)
+[wrangler:info] GET /dist/tajawal-arabic-700-normal-P3H7OBGL.woff2 304 Not Modified (19ms)
+[wrangler:info] GET /dist/tajawal-latin-700-normal-7KSL63JY.woff2 304 Not Modified (21ms)
+[wrangler:info] GET /content/catcher/tribe.js 200 OK (12ms)
+[wrangler:info] GET /content/catcher/theme.js 200 OK (21ms)
+[wrangler:info] GET /content/catcher/theme_parameters/theme.json 200 OK (31ms)
+[wrangler:info] GET /content/Puzzle.js 200 OK (10ms)
+[wrangler:info] GET /content/custom_blockly_blocks/catcher_when_caught.json 200 OK (8ms)
+[wrangler:info] GET /content/custom_blockly_blocks/catcher_when_missed.json 200 OK (19ms)
+[wrangler:info] GET /content/custom_blockly_blocks/when_key_pressed.json 200 OK (29ms)
+[wrangler:info] GET /content/custom_blockly_blocks/move_left.json 200 OK (39ms)
+[wrangler:info] GET /content/custom_blockly_blocks/move_right.json 200 OK (52ms)
+[wrangler:info] GET /content/catcher/tribe.json 404 Not Found (7ms)
+[wrangler:info] GET /content/catcher/theme_parameters/sky.svg 200 OK (8ms)
+[wrangler:info] GET /assets/flag.png 304 Not Modified (12ms)
+[wrangler:info] GET /assets/logo.png 304 Not Modified (9ms)
+[wrangler:info] GET /dist/cairo-arabic-700-normal-AUPFHDUF.woff2 304 Not Modified (12ms)
+[wrangler:info] GET /content/catcher/theme_parameters/orange.svg 200 OK (19ms)
+[wrangler:info] GET /content/catcher/theme_parameters/basket.svg 200 OK (28ms)
+[wrangler:info] GET /dist/cairo-latin-800-normal-W3Q6IGBG.woff2 304 Not Modified (31ms)
+[wrangler:info] GET /dist/cairo-latin-700-normal-UTGYQEQO.woff2 304 Not Modified (32ms)
+[wrangler:info] GET /dist/tajawal-latin-400-normal-FDC6VRGD.woff2 304 Not Modified (20ms)
+[wrangler:info] GET /dist/cairo-arabic-800-normal-B6SYGZKL.woff2 304 Not Modified (36ms)
+[wrangler:info] GET /dist/tajawal-arabic-400-normal-FXQDC2BB.woff2 304 Not Modified (15ms)
+
+ *  History restored 
+
+PS C:\Users\[redacted]\Downloads\kids-code-academy-v0-main\kids-code-academy-v0-main> npm.cmd --prefix spa test
+
+> test
+> vitest run
+
+
+ RUN  v5.0.2 C:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/spa
+
+
+
+ ❯ test/background.test.ts [queued]
+ ❯ test/catcher.test.ts [queued]
+ ❯ test/description.test.ts [queued]
+ ❯ test/flag.test.ts [queued]
+ ❯ test/interpreter.test.ts [queued]
+ ❯ test/maze.test.ts [queued]
+ ❯ test/preview.test.ts [queued]
+ ❯ test/pythonColours.test.ts [queued]
+ ❯ test/pythonLine.test.ts [queued]
+ ❯ test/pythonSnippets.test.ts [queued]
+
+ ❯ test/background.test.ts [queued]
+ ❯ test/catcher.test.ts [queued]
+ ❯ test/description.test.ts [queued]
+ ❯ test/enlarge.test.ts [queued]
+ ❯ test/flag.test.ts [queued]
+ ❯ test/interpreter.test.ts [queued]
+ ❯ test/maze.test.ts 0/12
+ ❯ test/preview.test.ts [queued]
+ ❯ test/pythonColours.test.ts [queued]
+ ❯ test/pythonFriendly.test.ts [queued]
+ ❯ test/pythonLine.test.ts [queued]
+ ❯ test/pythonSession.test.ts [queued]
+ ❯ test/pythonSnippets.test.ts [queued]
+ ❯ test/runner.test.ts [queued]
+ ✓ test/interpreter.test.ts (12 tests) 20ms
+
+ ❯ test/background.test.ts 0/8
+ ❯ test/catcher.test.ts [queued]
+ ❯ test/description.test.ts [queued]
+ ❯ test/enlarge.test.ts [queued]
+ ❯ test/flag.test.ts [queued]
+ ❯ test/interpreter.test.ts 12/12
+ ❯ test/maze.test.ts 0/12
+ ❯ test/preview.test.ts [queued]
+ ❯ test/pythonColours.test.ts [queued]
+ ❯ test/pythonFriendly.test.ts [queued]
+ ❯ test/pythonLine.test.ts [queued]
+ ❯ test/pythonSession.test.ts 0/10
+ ❯ test/pythonSnippets.test.ts [queued]
+ ❯ test/runner.test.ts 0/13
+
+ ❯ test/background.test.ts 1/8
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts [queued]
+ ❯ test/enlarge.test.ts 0/12
+ ❯ test/flag.test.ts [queued]
+ ❯ test/interpreter.test.ts 12/12
+ ❯ test/maze.test.ts 3/12
+ ❯ test/preview.test.ts [queued]
+ ❯ test/pythonColours.test.ts [queued]
+ ❯ test/pythonFriendly.test.ts [queued]
+ ❯ test/pythonLine.test.ts [queued]
+ ❯ test/pythonSession.test.ts 0/10
+ ❯ test/pythonSnippets.test.ts 0/9
+ ❯ test/runner.test.ts 7/13
+ ✓ test/background.test.ts (8 tests) 217ms
+
+ ❯ test/background.test.ts 8/8
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 0/12
+ ❯ test/flag.test.ts 0/10
+ ❯ test/interpreter.test.ts 12/12
+ ❯ test/maze.test.ts 3/12
+ ❯ test/preview.test.ts 0/69
+ ❯ test/pythonColours.test.ts [queued]
+ ❯ test/pythonFriendly.test.ts [queued]
+ ❯ test/pythonLine.test.ts [queued]
+ ❯ test/pythonSession.test.ts 1/10
+ ❯ test/pythonSnippets.test.ts 1/9
+ ❯ test/runner.test.ts 10/13
+stderr | test/preview.test.ts > message handling > sends an error when rendering throws, and keeps working
+preview draft failed Error: boom
+    at C:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/spa/test/preview.test.ts:98:50
+    at file:///C:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/spa/node_modules/vitest/dist/chunks/run.C5UmxDPh.js:1628:35
+    at file:///C:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/spa/node_modules/vitest/dist/chunks/run.C5UmxDPh.js:2783:26
+    at file:///C:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/spa/node_modules/vitest/dist/chunks/run.C5UmxDPh.js:3319:20
+    at new Promise (<anonymous>)
+    at runWithCancel (file:///C:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/spa/node_modules/vitest/dist/chunks/run.C5UmxDPh.js:3314:10)
+    at file:///C:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/spa/node_modules/vitest/dist/chunks/run.C5UmxDPh.js:3299:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (file:///C:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/spa/node_modules/vitest/dist/chunks/run.C5UmxDPh.js:3257:10)
+    at file:///C:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/spa/node_modules/vitest/dist/chunks/run.C5UmxDPh.js:3876:64
+
+
+ ❯ test/background.test.ts 8/8
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 0/12
+ ❯ test/flag.test.ts 0/10
+ ❯ test/interpreter.test.ts 12/12
+ ❯ test/maze.test.ts 3/12
+ ❯ test/preview.test.ts 0/69
+ ❯ test/pythonColours.test.ts [queued]
+ ❯ test/pythonFriendly.test.ts [queued]
+ ❯ test/pythonLine.test.ts [queued]
+ ❯ test/pythonSession.test.ts 1/10
+ ❯ test/pythonSnippets.test.ts 1/9
+ ❯ test/runner.test.ts 10/13
+ ❯ test/pythonSnippets.test.ts (9 tests | 1 failed) 256ms
+   ❯ python snippet palette mirrors the Blockly toolbox (9)
+     ✓ catcher: one card per toolbox block, same order, none extra 45ms
+     ✓ space: one card per toolbox block, same order, none extra 13ms
+     ✓ captions are the block's own Arabic tooltip 43ms
+     ✓ custom if and repeat-until blocks show their template with placeholders 1ms
+     ✓ built-in blocks: loop from the override table 3ms
+     × built-in blocks without an override come from Blockly's generator with ... placeholders 20ms
+     ✓ a toolbox without loops shows no for/while cards 1ms
+     ✓ the key of a key block defaults to ArrowUp when its field has no default 29ms
+     ✓ has no hardcoded cards: an empty toolbox gives an empty palette 1ms
+ ✓ test/runner.test.ts (13 tests) 474ms
+
+ ❯ test/background.test.ts 8/8
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 0/12
+ ❯ test/flag.test.ts 0/10
+ ❯ test/interpreter.test.ts 12/12
+ ❯ test/maze.test.ts 8/12
+ ❯ test/preview.test.ts 22/69
+ ❯ test/pythonColours.test.ts 0/8
+ ❯ test/pythonFriendly.test.ts 0/28
+ ❯ test/pythonLine.test.ts 1/8
+ ❯ test/pythonSession.test.ts 2/10
+ ❯ test/pythonSnippets.test.ts 9/9
+ ❯ test/runner.test.ts 13/13
+
+ ❯ test/background.test.ts 8/8
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 0/12
+ ❯ test/flag.test.ts 0/10
+ ❯ test/interpreter.test.ts 12/12
+ ❯ test/maze.test.ts 9/12
+ ❯ test/preview.test.ts 25/69
+ ❯ test/pythonColours.test.ts 0/8
+ ❯ test/pythonFriendly.test.ts 0/28
+ ❯ test/pythonLine.test.ts 1/8
+ ❯ test/pythonSession.test.ts 2/10
+ ❯ test/pythonSnippets.test.ts 9/9
+ ❯ test/runner.test.ts 13/13
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/background.test.ts 8/8
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 0/12
+ ❯ test/flag.test.ts 0/10
+ ❯ test/interpreter.test.ts 12/12
+ ❯ test/maze.test.ts 10/12
+ ❯ test/preview.test.ts 39/69
+ ❯ test/pythonColours.test.ts 0/8
+ ❯ test/pythonFriendly.test.ts 0/28
+ ❯ test/pythonLine.test.ts 1/8
+ ❯ test/pythonSession.test.ts 2/10
+ ❯ test/pythonSnippets.test.ts 9/9
+ ❯ test/runner.test.ts 13/13
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/background.test.ts 8/8
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 0/12
+ ❯ test/flag.test.ts 0/10
+ ❯ test/interpreter.test.ts 12/12
+ ❯ test/maze.test.ts 11/12
+ ❯ test/preview.test.ts 46/69
+ ❯ test/pythonColours.test.ts 2/8
+ ❯ test/pythonFriendly.test.ts 19/28
+ ❯ test/pythonLine.test.ts 2/8
+ ❯ test/pythonSession.test.ts 2/10
+ ❯ test/pythonSnippets.test.ts 9/9
+ ❯ test/runner.test.ts 13/13
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+stderr | test/preview.test.ts > theme draft > renderer > sends the theme's own Arabic message through startPreview
+preview draft failed PreviewError: تعذّر عرض النمط. تحقّق من حقول النمط والصور.
+    at loadDraft (C:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/spa/src/ui/preview.ts:79:13)
+    at processTicksAndRejections (node:internal/process/task_queues:103:5)
+    at openPuzzle (C:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/spa/src/ui/app.ts:63:18)
+    at C:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/spa/src/ui/preview.ts:93:14
+    at drain (C:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/spa/src/preview.ts:158:9)
+    at C:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/spa/test/preview.test.ts:317:7
+    at file:///C:/Users/arjen/Downloads/kids-code-academy-v0-main/kids-code-academy-v0-main/spa/node_modules/vitest/dist/chunks/run.C5UmxDPh.js:2783:20
+
+
+ ❯ test/background.test.ts 8/8
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 0/12
+ ❯ test/flag.test.ts 7/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/preview.test.ts 56/69
+ ❯ test/pythonColours.test.ts 3/8
+ ❯ test/pythonFriendly.test.ts 20/28
+ ❯ test/pythonLine.test.ts 4/8
+ ❯ test/pythonSession.test.ts 2/10
+ ❯ test/pythonSnippets.test.ts 9/9
+ ❯ test/runner.test.ts 13/13
+ ✓ test/maze.test.ts (12 tests) 1003ms
+
+ ❯ test/background.test.ts 8/8
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 0/12
+ ❯ test/flag.test.ts 7/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/preview.test.ts 56/69
+ ❯ test/pythonColours.test.ts 3/8
+ ❯ test/pythonFriendly.test.ts 20/28
+ ❯ test/pythonLine.test.ts 4/8
+ ❯ test/pythonSession.test.ts 2/10
+ ❯ test/pythonSnippets.test.ts 9/9
+ ❯ test/runner.test.ts 13/13
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/background.test.ts 8/8
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 0/12
+ ❯ test/flag.test.ts 7/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/preview.test.ts 56/69
+ ❯ test/pythonColours.test.ts 3/8
+ ❯ test/pythonFriendly.test.ts 20/28
+ ❯ test/pythonLine.test.ts 4/8
+ ❯ test/pythonSession.test.ts 2/10
+ ❯ test/pythonSnippets.test.ts 9/9
+ ❯ test/runner.test.ts 13/13
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/background.test.ts 8/8
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 0/12
+ ❯ test/flag.test.ts 7/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/preview.test.ts 60/69
+ ❯ test/pythonColours.test.ts 3/8
+ ❯ test/pythonFriendly.test.ts 24/28
+ ❯ test/pythonLine.test.ts 4/8
+ ❯ test/pythonSession.test.ts 2/10
+ ❯ test/pythonSnippets.test.ts 9/9
+ ❯ test/runner.test.ts 13/13
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 1/12
+ ❯ test/flag.test.ts 8/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/preview.test.ts 60/69
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonFriendly.test.ts 28/28
+ ❯ test/pythonLine.test.ts 4/8
+ ❯ test/pythonSession.test.ts 2/10
+ ❯ test/pythonSnippets.test.ts 9/9
+ ❯ test/runner.test.ts 13/13
+ ✓ test/pythonFriendly.test.ts (28 tests) 757ms
+   ✓ error display (1)
+     ✓ shows Arabic first, marks the line, raw only behind «تفاصيل», and clears on edit 428ms
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 1/12
+ ❯ test/flag.test.ts 8/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/preview.test.ts 60/69
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonFriendly.test.ts 28/28
+ ❯ test/pythonLine.test.ts 4/8
+ ❯ test/pythonSession.test.ts 2/10
+ ❯ test/pythonSnippets.test.ts 9/9
+ ❯ test/runner.test.ts 13/13
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 1/12
+ ❯ test/flag.test.ts 8/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/preview.test.ts 60/69
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonFriendly.test.ts 28/28
+ ❯ test/pythonLine.test.ts 4/8
+ ❯ test/pythonSession.test.ts 2/10
+ ❯ test/pythonSnippets.test.ts 9/9
+ ❯ test/runner.test.ts 13/13
+ ✓ test/pythonColours.test.ts (8 tests) 581ms
+   ✓ colour map from block JSON (3)
+     ✓ a new block with a new colour changes its chip and its code colour with no other edit 387ms
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 1/12
+ ❯ test/flag.test.ts 8/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/preview.test.ts 60/69
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonFriendly.test.ts 28/28
+ ❯ test/pythonLine.test.ts 4/8
+ ❯ test/pythonSession.test.ts 2/10
+ ❯ test/pythonSnippets.test.ts 9/9
+ ❯ test/runner.test.ts 13/13
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 1/12
+ ❯ test/flag.test.ts 9/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/preview.test.ts 61/69
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonFriendly.test.ts 28/28
+ ❯ test/pythonLine.test.ts 4/8
+ ❯ test/pythonSession.test.ts 3/10
+ ❯ test/runner.test.ts 13/13
+ ✓ test/ui.test.ts (22 tests) 1071ms
+   ✓ session (6)
+     ✓ submits a pass, reruns from the initial state, and Reset restores it 489ms
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 1/12
+ ❯ test/flag.test.ts 9/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/preview.test.ts 61/69
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonFriendly.test.ts 28/28
+ ❯ test/pythonLine.test.ts 4/8
+ ❯ test/pythonSession.test.ts 3/10
+ ❯ test/runner.test.ts 13/13
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 1/12
+ ❯ test/flag.test.ts 9/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/preview.test.ts 61/69
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonFriendly.test.ts 28/28
+ ❯ test/pythonLine.test.ts 4/8
+ ❯ test/pythonSession.test.ts 3/10
+ ❯ test/runner.test.ts 13/13
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 2/12
+ ❯ test/flag.test.ts 10/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/preview.test.ts 61/69
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonFriendly.test.ts 28/28
+ ❯ test/pythonLine.test.ts 5/8
+ ❯ test/pythonSession.test.ts 5/10
+ ✓ test/flag.test.ts (10 tests) 1220ms
+   ✓ puzzle page (3)
+     ✓ Run is a flag button with an Arabic label and tooltip; Reset stays 718ms
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 2/12
+ ❯ test/flag.test.ts 10/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/preview.test.ts 61/69
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonFriendly.test.ts 28/28
+ ❯ test/pythonLine.test.ts 5/8
+ ❯ test/pythonSession.test.ts 5/10
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 2/12
+ ❯ test/flag.test.ts 10/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/preview.test.ts 61/69
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonFriendly.test.ts 28/28
+ ❯ test/pythonLine.test.ts 5/8
+ ❯ test/pythonSession.test.ts 5/10
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 3/12
+ ❯ test/flag.test.ts 10/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/preview.test.ts 61/69
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonFriendly.test.ts 28/28
+ ❯ test/pythonLine.test.ts 8/8
+ ❯ test/pythonSession.test.ts 7/10
+ ✓ test/pythonLine.test.ts (8 tests) 1136ms
+   ✓ highlight in the editor (2)
+     ✓ marks the line in the colour of the function it calls, and clears on edit 477ms
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 3/12
+ ❯ test/flag.test.ts 10/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/preview.test.ts 61/69
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonFriendly.test.ts 28/28
+ ❯ test/pythonLine.test.ts 8/8
+ ❯ test/pythonSession.test.ts 7/10
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 3/12
+ ❯ test/flag.test.ts 10/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/preview.test.ts 61/69
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonFriendly.test.ts 28/28
+ ❯ test/pythonLine.test.ts 8/8
+ ❯ test/pythonSession.test.ts 7/10
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 3/12
+ ❯ test/flag.test.ts 10/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonFriendly.test.ts 28/28
+ ❯ test/pythonLine.test.ts 8/8
+ ✓ test/pythonSession.test.ts (10 tests) 1791ms
+   ✓ PythonSession (10)
+     ✓ ends a program that never yields as a limit, then runs the next one 594ms
+     ✓ stops a query-only infinite loop 525ms
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 3/12
+ ❯ test/flag.test.ts 10/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonFriendly.test.ts 28/28
+ ❯ test/pythonLine.test.ts 8/8
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 3/12
+ ❯ test/flag.test.ts 10/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonFriendly.test.ts 28/28
+ ❯ test/pythonLine.test.ts 8/8
+ ✓ test/preview.test.ts (69 tests) 1691ms
+   ✓ preview needs no blocks or functions (FR-34) (8)
+     ✓ Run loads the starter's blocks lazily, once the files exist 630ms
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 0/5
+ ❯ test/enlarge.test.ts 3/12
+ ❯ test/flag.test.ts 10/10
+ ❯ test/maze.test.ts 12/12
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonFriendly.test.ts 28/28
+ ❯ test/pythonLine.test.ts 8/8
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 1/5
+ ❯ test/enlarge.test.ts 5/12
+ ❯ test/flag.test.ts 10/10
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonFriendly.test.ts 28/28
+ ❯ test/pythonLine.test.ts 8/8
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 1/5
+ ❯ test/enlarge.test.ts 6/12
+ ❯ test/flag.test.ts 10/10
+ ❯ test/pythonColours.test.ts 8/8
+ ❯ test/pythonLine.test.ts 8/8
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 1/5
+ ❯ test/enlarge.test.ts 8/12
+ ❯ test/flag.test.ts 10/10
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 1/5
+ ❯ test/enlarge.test.ts 9/12
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/catcher.test.ts 0/5
+ ❯ test/description.test.ts 1/5
+ ❯ test/enlarge.test.ts 10/12
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/catcher.test.ts 0/5
+ ✓ test/enlarge.test.ts (12 tests) 2464ms
+   ✓ enlarge puzzle (12)
+     ✓ has an Arabic button with icon, aria-label and aria-pressed 723ms
+     ✓ toggles on and off with the button, switching label and aria 314ms
+
+ ❯ test/catcher.test.ts 0/5
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/catcher.test.ts 0/5
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ ❯ test/catcher.test.ts 1/5
+ ✓ test/description.test.ts (5 tests) 2781ms
+   ✓ game description in the puzzle pane (5)
+     ✓ shows the puzzle's own description first (string or {ar}), then the theme's, then the tribe's 1234ms
+     ✓ empty or blank layers fall through to the next one 479ms
+     ✓ falls back to the generic text when no layer has one (no tribe.json, empty, no description, bad shape) 749ms
+
+
+
+
+ ❯ test/catcher.test.ts 1/5
+
+ ❯ test/catcher.test.ts 1/5
+ ❯ test/collect.test.ts 0/8
+ ✓ test/python.test.ts (9 tests) 42ms
+
+ ❯ test/catcher.test.ts 1/5
+ ❯ test/collect.test.ts 3/8
+ ❯ test/fragments.test.ts [queued]
+ ✓ test/collect.test.ts (8 tests) 195ms
+
+ ❯ test/catcher.test.ts 1/5
+ ❯ test/fragments.test.ts 0/6
+ ✓ test/fragments.test.ts (6 tests) 137ms
+
+ ❯ test/catcher.test.ts 1/5
+ ❯ test/deploy.test.ts 0/3
+ ❯ test/multiTheme.test.ts 0/6
+ ❯ test/predefinedFunctions.test.ts [queued]
+ ❯ test/pythonEditor.test.ts 0/6
+ ✓ test/pythonInsert.test.ts (8 tests) 9ms
+ ✓ test/multiTheme.test.ts (6 tests) 97ms
+ ✓ test/actions.test.ts (3 tests) 8ms
+
+ ❯ test/catcher.test.ts 1/5
+ ❯ test/deploy.test.ts 0/3
+ ❯ test/predefinedFunctions.test.ts 1/3
+ ❯ test/pythonEditor.test.ts 0/6
+ ✓ test/predefinedFunctions.test.ts (3 tests) 46ms
+ ✓ test/runButton.test.ts (2 tests) 5ms
+
+ ❯ test/catcher.test.ts 1/5
+ ❯ test/deploy.test.ts 0/3
+ ❯ test/mainCheck.test.ts 1/2
+ ✓ test/mainCheck.test.ts (2 tests) 6ms
+ ✓ test/pythonEditor.test.ts (6 tests) 378ms
+
+
+ ❯ test/catcher.test.ts 1/5
+
+
+ ❯ test/catcher.test.ts 1/5
+ ✓ test/deploy.test.ts (3 tests) 618ms
+   ✓ deployment: cross-origin isolation headers reach the assets root (3)
+     ✓ the built assets have _headers at the root with COOP and COEP, next to index.html and Pyodide 594ms
+
+
+
+
+
+
+
+
+
+ ✓ test/catcher.test.ts (5 tests) 13922ms
+   ✓ catcher tribe (real-time) (5)
+     ✓ ticks, draws and ends on its own when nobody plays 2790ms
+     ✓ puzzle 1: key handlers move the basket; a player catching everything passes 4545ms
+     ✓ puzzle 1: without a right-arrow handler, right presses are dropped 4106ms
+     ✓ puzzle 2: a caught handler (emit) catches every object with no keys 2415ms
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯ Failed Tests 1 ⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯
+
+ FAIL  test/pythonSnippets.test.ts > python snippet palette mirrors the Blockly toolbox > built-in blocks without an override come from Blockly's generator with ... placeholders
+AssertionError: expected undefined to be 'while ...:\n    ...' // Object.is equality
+
+- Expected:
+"while ...:
+    ..."
+
++ Received:
+undefined
+
+ ❯ test/pythonSnippets.test.ts:93:46
+     91|       registerCustomBlocks(p.customBlocks);
+     92|       const byBlock = Object.fromEntries(cards(p).map((s) => [s.block, s.code]));
+     93|       expect(byBlock["controls_whileUntil"]).toBe("while ...:\n    ...");
+       |                                              ^
+     94|       expect(byBlock["controls_if"]).toBe("if ...:\n    ...");
+     95|       expect(byBlock["logic_boolean"]).toBe("True");
+
+⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯[1/1]⎯
+
+
+ Test Files  1 failed | 25 passed (26)
+      Tests  1 failed | 286 passed (287)
+   Start at  16:13:44
+   Duration  22.52s (environment 80%, tests 15%, transform 3%, import 2%)
+
+Environment  jsdom was created 26 times · 163.93s total, 80% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments

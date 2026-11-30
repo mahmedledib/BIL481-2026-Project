@@ -1,0 +1,10 @@
+User-provided terminal transcripts, 29 November 2026
+> npm.cmd run typecheck
+> typecheck
+> tsc --noEmit
+No diagnostic shown; exit code not separately captured.
+> npm.cmd --prefix spa run build
+> build
+> node scripts/build.mjs
+> $LASTEXITCODE
+0
