@@ -1,0 +1,6 @@
+Node: v22.16.0
+TypeScript: Version 5.8.3
+Test command: KIDSCODE_ROOT=<original source directory> NODE_PATH=<global npm modules> node --test assignment2/tests/source-audit.cjs
+Registry probe: npm ping --fetch-retries=0 --fetch-timeout=5000
+Observed error: getaddrinfo EAI_AGAIN registry.npmjs.org
+Full dependency installation, Vitest, Playwright, coverage and performance runs not performed in this revision.
